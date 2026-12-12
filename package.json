@@ -1,0 +1,32 @@
+{
+  "name": "bardrop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "demo": "npm run build && node server/demo.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@fontsource/anton": "^5.3.1",
+    "csv-parse": "^6.2.1",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^8.3.1",
+    "lucide-react": "^0.577.0",
+    "mongodb": "^6.22.0",
+    "onnxruntime-web": "^1.20.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vosk-browser": "0.0.8"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "^10.4.3",
+    "prettier": "^3.10.2",
+    "supertest": "^7.3.2",
+    "vite": "^7.3.8"
+  }
+}
