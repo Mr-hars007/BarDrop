@@ -199,7 +199,3 @@ Browser checks used Chromium, synthetic speech and a local MongoDB process. To r
 - Keep the tab active. Model loading and processing can take longer on phones. Site storage restrictions can prevent model caching. Use a recent Chromium browser.
 - Scores are calculated on the client and can be edited. The server validates ranges only. This is a practice game.
 - The demo and tests need a MongoDB executable. The demo database is temporary.
-
-## AI development experience
-
-OpenAI Codex assisted with the implementation, debugging and test runs. Code0 use is pending. The workspace recommends the extension. See the [Code0 activity guide](CODE0.md) for four proposed tasks. Replace this paragraph with verified Code0 activities before submission.
