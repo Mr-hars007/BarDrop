@@ -1,8 +1,10 @@
+![BarDrop demo showing beat selection, live rhyme cues, and scoring](docs/bardrop-demo.gif)
+
+**[Watch the BarDrop walkthrough (MP4)](docs/bardrop-walkthrough.mp4)** · On-screen captions and an original BarDrop instrumental.
+
 # BarDrop
 
 BarDrop helps rappers practise rhythm and rhyme without a separate beat player, timer or word list. Freestyle alone or challenge a friend on one device.
-
-![Studio with five instrumentals and round controls](docs/studio.png)
 
 ## Quick start
 
