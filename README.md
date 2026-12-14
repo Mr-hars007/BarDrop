@@ -1,6 +1,6 @@
 ![BarDrop demo showing beat selection, live rhyme cues, and scoring](docs/bardrop-demo.gif)
 
-**[Watch the BarDrop walkthrough (MP4)](docs/bardrop-walkthrough.mp4)** · On-screen captions and an original BarDrop instrumental.
+https://github.com/user-attachments/assets/abf0bebe-f530-41c6-8988-bc337d04ee8f
 
 # BarDrop
 
@@ -38,7 +38,7 @@ Use HTTPS and set NODE_ENV to production for secure cookies on a public host. Ke
 
 Turn your device during a round to switch between portrait and landscape. The stage resizes to fit the space between the controls. In Easy mode, the current word stays in view. On short screens, scroll through the setup options. On phones, the start button stays at the bottom.
 
-[Phone setup](docs/mobile.png) · [Phone battle](docs/mobile-battle.png)
+<img src="docs/mobile.png" alt="Phone setup with round settings and beat selection" width="260"> <img src="docs/mobile-battle.png" alt="Phone battle showing the live rhyme prompt" width="260">
 
 ## Play
 
@@ -77,10 +77,14 @@ This is a context estimate for a game. It cannot establish truth or fully unders
 
 | Level | Visible prompt |
 | --- | --- |
-| [Easy](docs/easy.png) | Scroll through every ending. The active line moves into view. Make up all the missing lyrics. |
-| [Medium](docs/medium.png) | See the current ending and the next ending. |
-| [Hard](docs/hard.png) | See only the current ending. |
-| [Super Hard](docs/extreme.png) | The app draws a random first and last word at each line boundary. Use both in order. |
+| Easy | Scroll through every ending. The active line moves into view. Make up all the missing lyrics. |
+| Medium | See the current ending and the next ending. |
+| Hard | See only the current ending. |
+| Super Hard | The app draws a random first and last word at each line boundary. Use both in order. |
+
+| Easy | Medium | Hard |
+| :---: | :---: | :---: |
+| <img src="docs/easy.png" alt="Easy mode showing all rhyme cues" width="135"> | <img src="docs/medium.png" alt="Medium mode showing the current and next cues" width="260"> | <img src="docs/hard.png" alt="Hard mode showing only the current cue" width="260"> |
 
 Auto mix switches the pattern every four lines. Easy focuses on simple rhymes and topics. Medium adds alternating and near rhymes. Hard adds mirror rhymes and chaos. You can choose a pattern directly. Super Hard always uses Chaos.
 
@@ -117,8 +121,6 @@ Use a known word as the rhyme anchor, or enter the same new label on several row
 One entry can have 1 to 20 English letters. The upload limit is 2 MB and 20,000 rows. Each account holds up to 20,000 personal words. Uploads merge by lowercase spelling. The last row for a duplicate wins. An invalid row cancels the batch. The demo database clears on exit. Use the persistent setup to keep personal lists.
 
 In the automatic pronunciation groups, Easy uses up to 6 letters, Medium up to 9 and Hard or Super Hard up to 14. Related words and near rhymes use separate curated lists. A selected group or CSV overrides the usual length limit. If there are fewer words than lines, the game reshuffles after each pass. Custom selection is unavailable in Super Hard.
-
-[Mobile layout](docs/mobile.png)
 
 ## Follow my flow
 
